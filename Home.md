@@ -47,6 +47,13 @@ Falls Sensoren fehlen oder Fehler auftreten:
 
 ---
 
+### ❓ Plötzlich fehlen Entitäten oder Sensoren sind nicht mehr verfügbar.
+
+Versuche zunächst die Integration neu zu starten. Sollte das keinen Erfolg haben, starte bitte Homeassistant komplett neu.
+Besteht das Problem weiterhin, siehe "Firmware Änderungen".
+
+---
+
 ### ❓ Wie kann ich die Entitäten auf dem Dashboard anzeigen?
 
 Ich empfehle die "sunsync-power-flow-card" (https://github.com/slipx06/Sunsynk-Power-Flow-Card)
