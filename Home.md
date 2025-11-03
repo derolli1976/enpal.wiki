@@ -149,4 +149,26 @@ Folgende Konfiguration ist ein guter Start:
 	  columns: full
 	  rows: 8
 	  
+---
+
+### ❓ Welche Entitäten muss ich für das Energy Dashboard verwenden?
+
+**Netzbezug:**
+
+`Inverter: Energy Grid Import Day`
+
+**Netzeinspeisung:**
+
+`Inverter: Energy Grid Export Day`
+
+**PV-Erzeugung:**
+
+`Inverter: Energy produced total (DC)`
+
+**Heimspeicher:**
+
+`Energy Battery Discharge Day`
+
+`Energy Battery Charge Day`
+
 
