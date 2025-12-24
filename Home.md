@@ -171,4 +171,7 @@ Folgende Konfiguration ist ein guter Start:
 
 `Energy Battery Charge Day`
 
+Das Energy-Dashboard verlangt, wie der Name schon sagt, "Energie", also in kWh Sensoren. Die Sensornamen werden auf Basis der Namen auf der `deviceMessages` Seite automatisch erzeugt.
+Ein guter Start sind also Sensoren mit der Einheit `kWh` und irgendetwas mit "total" oder "day" im Namen.
+
 
